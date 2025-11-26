@@ -1,0 +1,10 @@
+1. for full generation of webpages after uploading all the relevant/sample files.
+
+i want two seperate web pages to show the contents of the tables in stock_brand.png
+and stock_category.png. use the same table names as given in the images.
+i want it to have a link to both webpages on dashboard.html.
+i want to edit/add/delete the values of the table in the database from the frontend itself.
+use the same column names as shown in the image for the frontend also.
+give it to me in sepearate files for html, css, js.
+
+
