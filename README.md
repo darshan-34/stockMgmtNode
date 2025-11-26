@@ -1,2 +1,1 @@
-# stockMgmtNode
-Demo/Sample stock management project using Node.js and PostgreSQL
+Demo/Sample liquor shop project using node.js and PostgreSQL

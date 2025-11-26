@@ -1,0 +1,13 @@
+username: testuser
+password: test123
+
+hostinger login
+ssh root@145.223.23.245
+Nano&ec@2025+++
+
+http://145.223.23.245:3000
+pm2 start server.js --name "nano-liquor-app"
+
+
+
+P@ssw0rdNano$ec

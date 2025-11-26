@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Dashboard - NANOSEC-PROJECT</title>
+    <link rel="stylesheet" href="/css/dashboard-styles.css">
+  </head>
+  <body>
+    <div class="dashboard-container">
+      <button class="logout-btn" onclick="logout()">Logout</button>
+
+      <h1>NANOSEC LIQUOR STOCK DASHBOARD</h1>
+
+      <div class="welcome-message">
+        <h2>Welcome to the Dashboard!</h2>
+        <p>You have successfully logged in to the LIQUOR STOCK system.</p>
+      </div>
+
+      <div class="dashboard-content">
+        <h3>System Features</h3>
+        <ul>
+          <li><a href="/depot-master">Depot Master Management</a></li>
+          <li><a href="/liquor-classification">Liquor Classification Management</a></li>
+          <li><a href="/liquor-uom-master">Liquor UOM Master Management</a></li>
+          <li><a href="/hsn-master">HSN Master Management</a></li>
+        </ul>
+      </div>
+
+      <div class="user-info">
+        <h3>User Information</h3>
+        <div id="userDetails">
+          Loading user information...
+        </div>
+      </div>
+    </div>
+
+
+    <script src="/js/dashboard-script.js"></script>
+  </body>
+</html>

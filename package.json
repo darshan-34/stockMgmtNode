@@ -1,0 +1,33 @@
+{
+  "name": "nanosec-liquor-login",
+  "version": "1.0.0",
+  "description": "nanosec-LIQUOR Login System",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "nodemon server.js"
+  },
+  "dependencies": {
+    "bcrypt": "^6.0.0",
+    "exceljs": "^4.4.0",
+    "express": "^4.21.2",
+    "express-session": "^1.18.2",
+    "pdfkit": "^0.15.0",
+    "pg": "^8.16.3"
+  },
+  "devDependencies": {
+    "nodemon": "^3.0.1"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/darshan-34/nodeProjectLiquor.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "bugs": {
+    "url": "https://github.com/darshan-34/nodeProjectLiquor/issues"
+  },
+  "homepage": "https://github.com/darshan-34/nodeProjectLiquor#readme"
+}
